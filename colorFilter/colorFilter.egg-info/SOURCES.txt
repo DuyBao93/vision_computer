@@ -1,0 +1,6 @@
+setup.py
+colorFilter.egg-info/PKG-INFO
+colorFilter.egg-info/SOURCES.txt
+colorFilter.egg-info/dependency_links.txt
+colorFilter.egg-info/requires.txt
+colorFilter.egg-info/top_level.txt
